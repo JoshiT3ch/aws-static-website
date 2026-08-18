@@ -259,6 +259,12 @@ footer p {
     font-size: 0.94rem;
 }
 
+.deployment-note {
+    margin-top: 8px;
+    font-size: 0.84rem;
+    color: #cfe3ee;
+}
+
 /* =========================
    Responsive Design
 ========================= */
