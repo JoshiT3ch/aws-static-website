@@ -3,10 +3,8 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
-
     <meta name="description"
           content="Cloud engineering portfolio of Joshi Gleen Hoy, an aspiring Cloud Engineer, BSIT student, developer, and IT support professional.">
 
@@ -15,426 +13,437 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<body>
+    <nav class="site-nav" aria-label="Primary navigation">
+        <div class="nav-inner">
+            <a class="brand" href="#top" aria-label="Joshi Gleen Hoy home">JGH</a>
 
-    <!-- =========================
-         HEADER
-    ========================== -->
+            <input class="nav-toggle"
+                   type="checkbox"
+                   id="nav-toggle"
+                   aria-label="Toggle navigation menu">
+            <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
 
-    <header class="site-header">
-
-        <div class="hero-content">
-
-            <h1>Joshi Gleen Hoy</h1>
-
-            <h2>Aspiring Cloud Engineer</h2>
-
-            <p class="hero-summary">
-                BSIT Student | IT Support | Flutter Developer |
-                Python | Data Analytics
-            </p>
-
-            <p class="hero-location">
-                Cagayan de Oro City, Northern Mindanao, Philippines
-            </p>
-
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </div>
+    </nav>
 
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <p class="eyebrow">Cloud Engineering Portfolio</p>
+                <h1>Joshi Gleen Hoy</h1>
+                <p class="hero-title">Aspiring Cloud Engineer</p>
+                <p class="hero-summary">
+                    BSIT Student | Cloud Engineering | IT Support | Python | Data Analytics
+                </p>
+                <p class="hero-location">
+                    Cagayan de Oro City, Northern Mindanao, Philippines
+                </p>
+
+                <div class="hero-actions" aria-label="Portfolio links">
+                    <a class="button button-primary" href="#cloud-project-1">View Cloud Project</a>
+                    <a class="button button-secondary"
+                       href="https://github.com/JoshiT3ch"
+                       target="_blank"
+                       rel="noopener">GitHub</a>
+                    <a class="button button-secondary"
+                       href="https://www.linkedin.com/in/joshi-gleen-hoy-6801b8392/"
+                       target="_blank"
+                       rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+
+            <aside class="hero-panel" aria-label="Cloud project highlights">
+                <div class="panel-header">
+                    <span class="panel-kicker">Project #1</span>
+                    <span class="status-pill">Completed</span>
+                </div>
+
+                <h2>Secure Static Website on AWS</h2>
+
+                <div class="deployment-card">
+                    <span>GitHub</span>
+                    <span>GitHub Actions</span>
+                    <span>Amazon S3</span>
+                    <span>CloudFront</span>
+                </div>
+
+                <p>
+                    Automated deployment, infrastructure as code, monitoring,
+                    alerts, and monthly budget safety controls.
+                </p>
+            </aside>
+        </div>
     </header>
 
+    <main id="main-content">
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <p class="section-label">About</p>
+                <h2>About Me</h2>
+            </div>
 
+            <div class="prose">
+                <p>
+                    I am a Bachelor of Science in Information Technology student
+                    with hands-on experience in IT support, troubleshooting,
+                    networking, system configuration, and customer operations.
+                </p>
 
-    <main>
+                <p>
+                    I am currently building practical cloud engineering skills
+                    through hands-on projects involving AWS, Infrastructure as
+                    Code, CI/CD automation, monitoring, and cloud operations.
+                </p>
 
-        <!-- =========================
-             ABOUT ME
-        ========================== -->
+                <p>
+                    My development background also includes Flutter application
+                    development, REST API integration, Python, data analytics,
+                    data cleaning, and visualization.
+                </p>
 
-        <section class="about-section">
-
-            <h2>About Me</h2>
-
-            <p>
-                I am a Bachelor of Science in Information Technology student
-                with hands-on experience in IT support, troubleshooting,
-                networking, system setup, and customer operations.
-            </p>
-
-            <p>
-                I am currently expanding my skills into cloud engineering,
-                software development, and data analytics. My development
-                experience includes building mobile applications using Flutter,
-                integrating APIs, and working with both frontend and backend
-                concepts.
-            </p>
-
-            <p>
-                I also have foundational experience in Python, data science,
-                data cleaning, analysis, and visualization. I use AI-assisted
-                development tools to support coding, debugging, learning,
-                and improving development workflows.
-            </p>
-
-            <p>
-                My current goal is to build practical cloud engineering
-                experience through hands-on projects involving AWS,
-                networking, security, automation, Infrastructure as Code,
-                and DevOps practices.
-            </p>
-
+                <p>
+                    My goal is to continue developing practical experience in
+                    cloud infrastructure, automation, security, networking, and
+                    DevOps while building projects that demonstrate real-world
+                    cloud engineering workflows.
+                </p>
+            </div>
         </section>
 
+        <section class="section skills-section" id="skills">
+            <div class="section-heading">
+                <p class="section-label">Skills</p>
+                <h2>Technical Skills</h2>
+            </div>
 
+            <div class="skills-grid">
+                <article class="skill-group">
+                    <h3>Cloud &amp; DevOps</h3>
+                    <ul class="chip-list" aria-label="Cloud and DevOps skills">
+                        <li>Amazon Web Services (AWS)</li>
+                        <li>Amazon S3</li>
+                        <li>Amazon CloudFront</li>
+                        <li>Amazon CloudWatch</li>
+                        <li>Amazon SNS</li>
+                        <li>AWS Budgets</li>
+                        <li>AWS CLI</li>
+                        <li>Terraform</li>
+                        <li>Infrastructure as Code (IaC)</li>
+                        <li>GitHub Actions</li>
+                        <li>CI/CD</li>
+                    </ul>
+                </article>
 
-        <!-- =========================
-             SKILLS
-        ========================== -->
+                <article class="skill-group">
+                    <h3>Development &amp; Data</h3>
+                    <ul class="chip-list" aria-label="Development and data skills">
+                        <li>Python</li>
+                        <li>Pandas</li>
+                        <li>Flutter</li>
+                        <li>REST API Integration</li>
+                        <li>Frontend and Backend Fundamentals</li>
+                        <li>Data Cleaning</li>
+                        <li>Data Analytics</li>
+                        <li>Data Visualization</li>
+                    </ul>
+                </article>
 
-        <section class="skills-section">
+                <article class="skill-group">
+                    <h3>IT Support &amp; Infrastructure</h3>
+                    <ul class="chip-list" aria-label="IT support and infrastructure skills">
+                        <li>IT Troubleshooting</li>
+                        <li>Technical Support</li>
+                        <li>Networking</li>
+                        <li>System Configuration</li>
+                        <li>Device Installation</li>
+                        <li>Help Desk / Customer Support</li>
+                    </ul>
+                </article>
 
-            <h2>Technical Skills</h2>
-
-            <ul>
-
-                <li>IT Troubleshooting and Technical Support</li>
-
-                <li>Networking and System Configuration</li>
-
-                <li>Flutter Development</li>
-
-                <li>REST API Integration</li>
-
-                <li>Frontend and Backend Fundamentals</li>
-
-                <li>Python</li>
-
-                <li>Pandas</li>
-
-                <li>Data Cleaning and Visualization</li>
-
-                <li>Data Analytics</li>
-
-                <li>Git and Basic Version Control</li>
-
-                <li>AI-Assisted Development Tools</li>
-
-                <li>Microsoft Office and Google Workspace</li>
-
-                <li>CRM and Help Desk Tools</li>
-
-            </ul>
-
+                <article class="skill-group">
+                    <h3>Tools</h3>
+                    <ul class="chip-list" aria-label="Tools">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>AI-Assisted Development Tools</li>
+                        <li>Microsoft Office</li>
+                        <li>Google Workspace</li>
+                        <li>CRM / Help Desk Tools</li>
+                    </ul>
+                </article>
+            </div>
         </section>
 
+        <section class="section projects-section" id="projects">
+            <div class="section-heading">
+                <p class="section-label">Projects</p>
+                <h2>Cloud Engineering Projects</h2>
+            </div>
 
+            <article class="project-card project-featured" id="cloud-project-1">
+                <div class="project-header">
+                    <div>
+                        <p class="project-number">Featured Cloud Project</p>
+                        <h3>Project #1: Secure Static Website on AWS</h3>
+                    </div>
+                    <span class="status-pill status-complete">Completed</span>
+                </div>
 
-        <!-- =========================
-             CLOUD PROJECTS
-        ========================== -->
-
-        <section class="projects-section">
-
-            <h2>Cloud Engineering Projects</h2>
-
-
-            <article class="project-card project-featured">
-
-                <h3>
-                    Project #1: Deploy a Secure Static Website on AWS
-                </h3>
-
-                <p>
-                    My first hands-on cloud engineering project.
-                    I am building and deploying this portfolio website
-                    while learning the fundamentals of AWS cloud
-                    infrastructure.
+                <p class="project-lede">
+                    My first end-to-end cloud engineering project, where I built,
+                    deployed, automated, managed, and monitored this portfolio
+                    website using AWS and Infrastructure as Code.
                 </p>
 
-                <h4>Project Goals</h4>
+                <div class="tech-stack">
+                    <h4>Tech Stack</h4>
+                    <ul class="badge-list" aria-label="Project tech stack">
+                        <li>AWS</li>
+                        <li>S3</li>
+                        <li>CloudFront</li>
+                        <li>Terraform</li>
+                        <li>GitHub Actions</li>
+                        <li>CloudWatch</li>
+                        <li>SNS</li>
+                        <li>AWS Budgets</li>
+                        <li>AWS CLI</li>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>CI/CD</li>
+                        <li>Infrastructure as Code</li>
+                    </ul>
+                </div>
 
-                <ul>
+                <div class="project-detail-grid">
+                    <div class="detail-panel">
+                        <h4>What I Built</h4>
+                        <ul class="check-list">
+                            <li>Hosted the static portfolio website using Amazon S3</li>
+                            <li>Delivered website content globally using Amazon CloudFront</li>
+                            <li>Used Git and GitHub for version control</li>
+                            <li>Automated deployments using GitHub Actions</li>
+                            <li>Managed AWS infrastructure using Terraform</li>
+                            <li>Practiced Terraform state management and resource imports</li>
+                            <li>Created a CloudWatch dashboard for CloudFront Requests, 4xx errors, and 5xx errors</li>
+                            <li>Created a CloudWatch alarm for elevated CloudFront 5xx errors</li>
+                            <li>Configured Amazon SNS email notifications for monitoring alerts</li>
+                            <li>Created an AWS monthly safety budget with spending alerts</li>
+                            <li>Used AWS CLI for authentication, verification, and troubleshooting</li>
+                            <li>Protected Terraform state and sensitive files using .gitignore</li>
+                        </ul>
+                    </div>
 
-                    <li>Host a static website using Amazon S3</li>
+                    <div class="architecture-panel">
+                        <h4>Architecture Overview</h4>
 
-                    <li>Deliver website content using Amazon CloudFront</li>
+                        <div class="architecture-grid" aria-label="Project architecture flows">
+                            <div class="flow-group">
+                                <h5>Deployment Path</h5>
+                                <ol class="vertical-flow">
+                                    <li>GitHub</li>
+                                    <li>GitHub Actions</li>
+                                    <li>Amazon S3</li>
+                                    <li>Amazon CloudFront</li>
+                                    <li>Portfolio Website</li>
+                                </ol>
+                            </div>
 
-                    <li>Secure the S3 origin using Origin Access Control</li>
+                            <div class="flow-group">
+                                <h5>Operations</h5>
+                                <div class="mini-flow" aria-label="CloudFront monitoring alert flow">
+                                    <span>CloudFront</span>
+                                    <span>CloudWatch</span>
+                                    <span>SNS Email Alerts</span>
+                                </div>
 
-                    <li>Configure HTTPS using AWS Certificate Manager</li>
-
-                    <li>Configure DNS using Amazon Route 53</li>
-
-                    <li>Use Git and GitHub for version control</li>
-
-                    <li>
-                        Automate deployments using GitHub Actions
-                    </li>
-
-                    <li>
-                        Provision infrastructure using Terraform
-                    </li>
-
-                </ul>
-
-                <p class="project-status">
-                    <strong>Status:</strong> In Progress
-                </p>
-
+                                <div class="mini-flow" aria-label="AWS budget monitoring flow">
+                                    <span>AWS Account</span>
+                                    <span>AWS Budget Monitoring</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </article>
-
         </section>
 
+        <section class="section other-projects-section" id="other-projects">
+            <div class="section-heading">
+                <p class="section-label">Additional Work</p>
+                <h2>Other Projects</h2>
+            </div>
 
+            <div class="card-grid three-column">
+                <article class="info-card">
+                    <h3>Flutter Mobile Applications</h3>
+                    <p>
+                        Developed mobile applications using Flutter,
+                        responsive user interfaces, API integration,
+                        and frontend and backend application logic.
+                    </p>
+                </article>
 
-        <!-- =========================
-             OTHER PROJECTS
-        ========================== -->
+                <article class="info-card">
+                    <h3>Python Data Analytics Projects</h3>
+                    <p>
+                        Worked with datasets using Python and Pandas
+                        for data cleaning, analysis, and visualization.
+                    </p>
+                </article>
 
-        <section class="other-projects-section">
-
-            <h2>Other Projects</h2>
-
-
-            <article>
-
-                <h3>Flutter Mobile Applications</h3>
-
-                <p>
-                    Developed mobile applications using Flutter,
-                    responsive user interfaces, API integration,
-                    and frontend and backend application logic.
-                </p>
-
-            </article>
-
-
-            <article>
-
-                <h3>Python Data Analytics Projects</h3>
-
-                <p>
-                    Worked with datasets using Python and Pandas
-                    for data cleaning, analysis, and visualization.
-                </p>
-
-            </article>
-
-
-            <article>
-
-                <h3>AI-Assisted Development</h3>
-
-                <p>
-                    Use AI development tools to support coding,
-                    debugging, problem solving, learning,
-                    and development workflow improvement.
-                </p>
-
-            </article>
-
+                <article class="info-card">
+                    <h3>AI-Assisted Development</h3>
+                    <p>
+                        Use AI development tools to support coding,
+                        debugging, problem solving, learning,
+                        and development workflow improvement.
+                    </p>
+                </article>
+            </div>
         </section>
 
+        <section class="section experience-section" id="experience">
+            <div class="section-heading">
+                <p class="section-label">Experience</p>
+                <h2>Experience</h2>
+            </div>
 
+            <div class="timeline">
+                <article class="timeline-card">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <div class="card-title-row">
+                            <h3>Freelance Tech Support</h3>
+                            <span class="date-pill">July 2015 - Present</span>
+                        </div>
+                        <p class="organization">Self-Employed</p>
+                        <ul>
+                            <li>Provide PC troubleshooting, system setup, and technical support.</li>
+                            <li>Assist with networking, device installation, and software configuration.</li>
+                            <li>Support users with technical and system-related issues.</li>
+                        </ul>
+                    </div>
+                </article>
 
-        <!-- =========================
-             EXPERIENCE
-        ========================== -->
-
-        <section class="experience-section">
-
-            <h2>Experience</h2>
-
-
-            <article>
-
-                <h3>Freelance Tech Support</h3>
-
-                <p>
-                    <strong>Self-Employed</strong>
-                </p>
-
-                <p>
-                    July 2015 - Present
-                </p>
-
-                <ul>
-
-                    <li>
-                        Provide PC troubleshooting, system setup,
-                        and technical support.
-                    </li>
-
-                    <li>
-                        Assist with networking, device installation,
-                        and software configuration.
-                    </li>
-
-                    <li>
-                        Support users with technical and
-                        system-related issues.
-                    </li>
-
-                </ul>
-
-            </article>
-
-
-            <article>
-
-                <h3>Sales Manager</h3>
-
-                <p>
-                    <strong>Gleen Construction</strong>
-                </p>
-
-                <p>
-                    May 2019 - April 2026
-                </p>
-
-                <ul>
-
-                    <li>
-                        Managed inventory and product availability.
-                    </li>
-
-                    <li>
-                        Conducted basic market research.
-                    </li>
-
-                    <li>
-                        Supported customer and business operations.
-                    </li>
-
-                </ul>
-
-            </article>
-
+                <article class="timeline-card">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <div class="timeline-content">
+                        <div class="card-title-row">
+                            <h3>Sales Manager</h3>
+                            <span class="date-pill">May 2019 - April 2026</span>
+                        </div>
+                        <p class="organization">Gleen Construction</p>
+                        <ul>
+                            <li>Managed inventory and product availability.</li>
+                            <li>Conducted basic market research.</li>
+                            <li>Supported customer and business operations.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
         </section>
 
+        <section class="section education-section" id="education">
+            <div class="section-heading">
+                <p class="section-label">Education</p>
+                <h2>Education</h2>
+            </div>
 
+            <div class="card-grid two-column">
+                <article class="info-card">
+                    <h3>Mapúa Malayan Digital College</h3>
+                    <p>Bachelor of Science in Information Technology</p>
+                    <span class="date-pill">2024 - Present</span>
+                </article>
 
-        <!-- =========================
-             EDUCATION
-        ========================== -->
-
-        <section class="education-section">
-
-            <h2>Education</h2>
-
-
-            <article>
-
-                <h3>Mapúa Malayan Digital College</h3>
-
-                <p>
-                    Bachelor of Science in Information Technology
-                </p>
-
-                <p>
-                    2024 - Present
-                </p>
-
-            </article>
-
-
-            <article>
-
-                <h3>Mapúa Malayan Digital College</h3>
-
-                <p>
-                    Entrepreneurship / Entrepreneurial Studies
-                </p>
-
-                <p>
-                    2024 - 2027
-                </p>
-
-            </article>
-
+                <article class="info-card">
+                    <h3>Mapúa Malayan Digital College</h3>
+                    <p>Entrepreneurship / Entrepreneurial Studies</p>
+                    <span class="date-pill">2024 - 2027</span>
+                </article>
+            </div>
         </section>
 
+        <section class="section certifications-section" id="certifications">
+            <div class="section-heading">
+                <p class="section-label">Training</p>
+                <h2>Certifications and Training</h2>
+            </div>
 
+            <div class="card-grid two-column">
+                <article class="cert-card">
+                    <h3>Cisco - Data Science Essentials with Python</h3>
+                    <span class="status-pill">Completed</span>
+                </article>
 
-        <!-- =========================
-             CERTIFICATIONS
-        ========================== -->
+                <article class="cert-card">
+                    <h3>Cisco - Data Analytics Essentials</h3>
+                    <span class="status-pill">Completed</span>
+                </article>
 
-        <section class="certifications-section">
+                <article class="cert-card">
+                    <h3>Cisco - Introduction to Data Science</h3>
+                    <span class="status-pill">Completed</span>
+                </article>
 
-            <h2>Certifications and Training</h2>
-
-            <ul>
-
-                <li>
-                    Cisco - Data Science Essentials with Python
-                </li>
-
-                <li>
-                    Cisco - Data Analytics Essentials
-                </li>
-
-                <li>
-                    Cisco - Introduction to Data Science
-                </li>
-
-                <li>
-                    AWS Cloud Practitioner - In Progress
-                </li>
-
-            </ul>
-
+                <article class="cert-card">
+                    <h3>AWS Cloud Practitioner</h3>
+                    <span class="status-pill status-progress">In Progress</span>
+                </article>
+            </div>
         </section>
 
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="section-label">Contact</p>
+                <h2>Connect With Me</h2>
+            </div>
 
-
-        <!-- =========================
-             CONTACT
-        ========================== -->
-
-        <section class="contact-section">
-
-            <h2>Connect With Me</h2>
-
-            <p>
-                LinkedIn:
-                <a href="https://www.linkedin.com/in/joshi-gleen-hoy-6801b8392/"
-                   target="_blank">
-                    View my LinkedIn Profile
+            <div class="contact-grid">
+                <a class="contact-card"
+                   href="https://www.linkedin.com/in/joshi-gleen-hoy-6801b8392/"
+                   target="_blank"
+                   rel="noopener">
+                    <span>LinkedIn</span>
+                    <strong>View my LinkedIn Profile</strong>
                 </a>
-            </p>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/JoshiT3ch"
-                   target="_blank">
-                    View my GitHub Projects
+                <a class="contact-card"
+                   href="https://github.com/JoshiT3ch"
+                   target="_blank"
+                   rel="noopener">
+                    <span>GitHub</span>
+                    <strong>View my GitHub Projects</strong>
                 </a>
-            </p>
-
+            </div>
         </section>
-
     </main>
 
-
-
-    <!-- =========================
-         FOOTER
-    ========================== -->
-
-    <footer>
-
+    <footer class="site-footer">
         <p>
-            Built by Joshi Gleen Hoy as part of my
-            Cloud Engineering learning journey.
+            Built by Joshi Gleen Hoy as part of my Cloud Engineering learning journey.
         </p>
-
         <p class="deployment-note">
-            Deployed automatically with GitHub Actions, AWS S3 & CloudFront
+            Deployed automatically with GitHub Actions to AWS S3 and CloudFront.
+            Infrastructure managed with Terraform and monitored with Amazon CloudWatch.
         </p>
-
     </footer>
-
 </body>
 
 </html>
