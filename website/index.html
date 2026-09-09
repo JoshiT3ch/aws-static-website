@@ -6,11 +6,13 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
     <meta name="description"
-          content="Cloud engineering portfolio of Joshi Gleen Hoy, an aspiring Cloud Engineer, BSIT student, developer, and IT support professional.">
+          content="Cloud engineering and automation portfolio of Joshi Gleen Hoy, featuring AWS infrastructure and an n8n AI lead capture and follow-up workflow.">
 
     <title>Joshi Gleen Hoy | Cloud Engineering Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/interactive.css">
+    <script src="js/portfolio.js" defer></script>
 </head>
 
 <body id="top">
@@ -31,9 +33,9 @@
             </label>
 
             <ul class="nav-links">
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#certifications">Certifications</a></li>
@@ -45,18 +47,19 @@
     <header class="hero">
         <div class="hero-inner">
             <div class="hero-copy">
-                <p class="eyebrow">Cloud Engineering Portfolio</p>
+                <p class="eyebrow">Cloud infrastructure · Intelligent automation</p>
                 <h1>Joshi Gleen Hoy</h1>
                 <p class="hero-title">Aspiring Cloud Engineer</p>
                 <p class="hero-summary">
-                    BSIT Student | Cloud Engineering | IT Support | Python | Data Analytics
+                    Building reliable infrastructure.<br>
+                    Connecting everyday tools with AI.
                 </p>
                 <p class="hero-location">
                     Cagayan de Oro City, Northern Mindanao, Philippines
                 </p>
 
                 <div class="hero-actions" aria-label="Portfolio links">
-                    <a class="button button-primary" href="#cloud-project-1">View Cloud Project</a>
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
                     <a class="button button-secondary"
                        href="https://github.com/JoshiT3ch"
                        target="_blank"
@@ -68,30 +71,209 @@
                 </div>
             </div>
 
-            <aside class="hero-panel" aria-label="Cloud project highlights">
+            <aside class="hero-panel" aria-label="Explore project architecture">
                 <div class="panel-header">
-                    <span class="panel-kicker">Project #1</span>
-                    <span class="status-pill">Completed</span>
+                    <span class="panel-kicker">Inside the build</span>
+                    <span class="diagram-label">Architecture explorer</span>
                 </div>
-
-                <h2>Secure Static Website on AWS</h2>
-
-                <div class="deployment-card">
-                    <span>GitHub</span>
-                    <span>GitHub Actions</span>
-                    <span>Amazon S3</span>
-                    <span>CloudFront</span>
+                <div class="explorer-switch js-only" role="group" aria-label="Choose a project architecture" hidden>
+                    <button type="button" data-architecture="cloud" aria-pressed="true">01 / AWS Cloud</button>
+                    <button type="button" data-architecture="automation" aria-pressed="false">02 / AI Automation</button>
                 </div>
-
-                <p>
-                    Automated deployment, infrastructure as code, monitoring,
-                    alerts, and monthly budget safety controls.
-                </p>
+                <h2 id="explorer-title">From commit to cloud.</h2>
+                <div class="explorer-nodes" id="explorer-nodes" aria-label="Architecture stages">
+                    <span>GitHub → GitHub Actions → Amazon S3 → CloudFront</span>
+                </div>
+                <div class="explorer-description" aria-live="polite" aria-atomic="true">
+                    <span id="explorer-step">01 / SOURCE</span>
+                    <h3 id="explorer-stage">GitHub</h3>
+                    <p id="explorer-copy">Version-controlled website and infrastructure. A push to main starts the deployment workflow.</p>
+                </div>
+                <a class="explorer-link" id="explorer-link" href="#cloud-project-1">Explore this project <span aria-hidden="true">↗</span></a>
+                <p class="explorer-hint js-only" hidden>Select a stage to see how it works.</p>
             </aside>
         </div>
     </header>
 
     <main id="main-content">
+        <section class="section projects-section" id="projects">
+            <div class="section-heading">
+                <p class="section-label">Selected work / 01—02</p>
+                <h2>Built to solve. Built to learn.</h2>
+                <p class="section-intro">Cloud infrastructure and AI automation, from architecture to implementation.</p>
+            </div>
+
+            <div class="project-toolbar js-only" hidden>
+                <div class="project-filters" role="group" aria-label="Filter projects">
+                    <button type="button" data-filter="all" aria-pressed="true">All projects <span>02</span></button>
+                    <button type="button" data-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+                    <button type="button" data-filter="automation" aria-pressed="false">AI Automation</button>
+                </div>
+                <p id="project-count" role="status">Showing 2 projects</p>
+            </div>
+
+            <article class="project-card project-featured" id="cloud-project-1" data-category="cloud">
+                <div class="project-header">
+                    <div>
+                        <p class="project-number">01 / Cloud &amp; DevOps</p>
+                        <h3>Secure Static Website on AWS</h3>
+                    </div>
+                    <span class="status-pill status-complete">Completed</span>
+                </div>
+
+                <p class="project-lede">
+                    My first end-to-end cloud engineering project, where I built,
+                    deployed, automated, managed, and monitored this portfolio
+                    website using AWS and Infrastructure as Code.
+                </p>
+
+                <div class="tech-stack">
+                    <h4>Tech Stack</h4>
+                    <ul class="badge-list" aria-label="Project tech stack">
+                        <li>AWS</li>
+                        <li>S3</li>
+                        <li>CloudFront</li>
+                        <li>Terraform</li>
+                        <li>GitHub Actions</li>
+                        <li>CloudWatch</li>
+                        <li>SNS</li>
+                        <li>AWS Budgets</li>
+                        <li>AWS CLI</li>
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>CI/CD</li>
+                        <li>Infrastructure as Code</li>
+                    </ul>
+                </div>
+
+                <details class="project-details">
+                    <summary>Explore the build <span aria-hidden="true">+</span></summary>
+                <div class="project-detail-grid">
+                    <div class="detail-panel">
+                        <h4>What I Built</h4>
+                        <ul class="check-list">
+                            <li>Hosted the static portfolio website using Amazon S3</li>
+                            <li>Delivered website content globally using Amazon CloudFront</li>
+                            <li>Used Git and GitHub for version control</li>
+                            <li>Automated deployments using GitHub Actions</li>
+                            <li>Managed AWS infrastructure using Terraform</li>
+                            <li>Practiced Terraform state management and resource imports</li>
+                            <li>Created a CloudWatch dashboard for CloudFront Requests, 4xx errors, and 5xx errors</li>
+                            <li>Created a CloudWatch alarm for elevated CloudFront 5xx errors</li>
+                            <li>Configured Amazon SNS email notifications for monitoring alerts</li>
+                            <li>Created an AWS monthly safety budget with spending alerts</li>
+                            <li>Used AWS CLI for authentication, verification, and troubleshooting</li>
+                            <li>Protected Terraform state and sensitive files using .gitignore</li>
+                        </ul>
+                    </div>
+
+                    <div class="architecture-panel">
+                        <h4>Architecture Overview</h4>
+
+                        <div class="architecture-grid" aria-label="Project architecture flows">
+                            <div class="flow-group">
+                                <h5>Deployment Path</h5>
+                                <ol class="vertical-flow">
+                                    <li>GitHub</li>
+                                    <li>GitHub Actions</li>
+                                    <li>Amazon S3</li>
+                                    <li>Amazon CloudFront</li>
+                                    <li>Portfolio Website</li>
+                                </ol>
+                            </div>
+
+                            <div class="flow-group">
+                                <h5>Operations</h5>
+                                <div class="mini-flow" aria-label="CloudFront monitoring alert flow">
+                                    <span>CloudFront</span>
+                                    <span>CloudWatch</span>
+                                    <span>SNS Email Alerts</span>
+                                </div>
+
+                                <div class="mini-flow" aria-label="AWS budget monitoring flow">
+                                    <span>AWS Account</span>
+                                    <span>AWS Budget Monitoring</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </details>
+            </article>
+            <article class="project-card" id="automation-project-2" data-category="automation">
+                <div class="project-header">
+                    <div>
+                        <p class="project-number">02 / AI Automation</p>
+                        <h3>AI Lead Capture and Follow-Up</h3>
+                    </div>
+                    <span class="date-pill">n8n Workflow</span>
+                </div>
+
+                <p class="project-lede">
+                    An n8n workflow designed to turn new leads in Google Sheets
+                    into AI-assisted email follow-ups. It classifies incoming
+                    inquiries and connects the general inquiry route to an AI
+                    agent and Gmail.
+                </p>
+
+                <figure class="workflow-preview">
+                    <a class="workflow-open" href="images/n8n1.png" target="_blank" rel="noopener"
+                       aria-label="Open the n8n workflow screenshot at full size in a new tab">
+                        <img src="images/n8n1.png"
+                             alt="n8n workflow showing a Google Sheets row-added trigger, a Text Classifier, a general inquiry route to an AI Agent, and a Gmail send-message node. OpenRouter chat models connect to the classifier and agent."
+                             width="2273" height="1167" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption>
+                        AI Lead Capture and Follow-Up in the n8n editor.
+                        <a class="workflow-open" href="images/n8n1.png" target="_blank" rel="noopener">Explore screenshot ↗</a>
+                    </figcaption>
+                </figure>
+
+                <div class="tech-stack">
+                    <h4>Tech Stack</h4>
+                    <ul class="badge-list" aria-label="Automation project tech stack">
+                        <li>n8n</li>
+                        <li>Google Sheets</li>
+                        <li>Text Classifier</li>
+                        <li>AI Agent</li>
+                        <li>OpenRouter</li>
+                        <li>Gmail</li>
+                    </ul>
+                </div>
+
+                <details class="project-details">
+                    <summary>Explore the build <span aria-hidden="true">+</span></summary>
+                <div class="project-detail-grid">
+                    <div class="detail-panel">
+                        <h4>What I Built</h4>
+                        <ul class="check-list">
+                            <li>A Google Sheets trigger that starts the workflow when a new row is added</li>
+                            <li>A text classifier with appointment, pricing, general inquiry, partnership, and other categories</li>
+                            <li>A general inquiry route connected to an AI agent for follow-up generation</li>
+                            <li>OpenRouter chat model connections for the classifier and AI agent</li>
+                            <li>A Gmail send-message step connected to the agent output</li>
+                        </ul>
+                    </div>
+
+                    <div class="architecture-panel">
+                        <h4>Workflow Overview</h4>
+                        <ol class="vertical-flow" aria-label="General inquiry follow-up flow">
+                            <li>New Row in Google Sheets</li>
+                            <li>Classify the Inquiry</li>
+                            <li>General Inquiry → AI Agent</li>
+                            <li>Send Follow-Up through Gmail</li>
+                        </ol>
+                        <p class="workflow-note">
+                            The screenshot shows the general inquiry route connected
+                            to the agent. The other categories provide room for
+                            dedicated follow-up paths.
+                        </p>
+                    </div>
+                </div>
+                </details>
+            </article>
+        </section>
+
         <section class="section about-section" id="about">
             <div class="section-heading">
                 <p class="section-label">About</p>
@@ -114,7 +296,8 @@
                 <p>
                     My development background also includes Flutter application
                     development, REST API integration, Python, data analytics,
-                    data cleaning, and visualization.
+                    data cleaning, and visualization. I also build n8n workflows
+                    that connect Google Workspace with AI-powered automation.
                 </p>
 
                 <p>
@@ -181,6 +364,8 @@
                     <ul class="chip-list" aria-label="Tools">
                         <li>Git</li>
                         <li>GitHub</li>
+                        <li>n8n</li>
+                        <li>OpenRouter</li>
                         <li>AI-Assisted Development Tools</li>
                         <li>Microsoft Office</li>
                         <li>Google Workspace</li>
@@ -188,99 +373,6 @@
                     </ul>
                 </article>
             </div>
-        </section>
-
-        <section class="section projects-section" id="projects">
-            <div class="section-heading">
-                <p class="section-label">Projects</p>
-                <h2>Cloud Engineering Projects</h2>
-            </div>
-
-            <article class="project-card project-featured" id="cloud-project-1">
-                <div class="project-header">
-                    <div>
-                        <p class="project-number">Featured Cloud Project</p>
-                        <h3>Project #1: Secure Static Website on AWS</h3>
-                    </div>
-                    <span class="status-pill status-complete">Completed</span>
-                </div>
-
-                <p class="project-lede">
-                    My first end-to-end cloud engineering project, where I built,
-                    deployed, automated, managed, and monitored this portfolio
-                    website using AWS and Infrastructure as Code.
-                </p>
-
-                <div class="tech-stack">
-                    <h4>Tech Stack</h4>
-                    <ul class="badge-list" aria-label="Project tech stack">
-                        <li>AWS</li>
-                        <li>S3</li>
-                        <li>CloudFront</li>
-                        <li>Terraform</li>
-                        <li>GitHub Actions</li>
-                        <li>CloudWatch</li>
-                        <li>SNS</li>
-                        <li>AWS Budgets</li>
-                        <li>AWS CLI</li>
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>CI/CD</li>
-                        <li>Infrastructure as Code</li>
-                    </ul>
-                </div>
-
-                <div class="project-detail-grid">
-                    <div class="detail-panel">
-                        <h4>What I Built</h4>
-                        <ul class="check-list">
-                            <li>Hosted the static portfolio website using Amazon S3</li>
-                            <li>Delivered website content globally using Amazon CloudFront</li>
-                            <li>Used Git and GitHub for version control</li>
-                            <li>Automated deployments using GitHub Actions</li>
-                            <li>Managed AWS infrastructure using Terraform</li>
-                            <li>Practiced Terraform state management and resource imports</li>
-                            <li>Created a CloudWatch dashboard for CloudFront Requests, 4xx errors, and 5xx errors</li>
-                            <li>Created a CloudWatch alarm for elevated CloudFront 5xx errors</li>
-                            <li>Configured Amazon SNS email notifications for monitoring alerts</li>
-                            <li>Created an AWS monthly safety budget with spending alerts</li>
-                            <li>Used AWS CLI for authentication, verification, and troubleshooting</li>
-                            <li>Protected Terraform state and sensitive files using .gitignore</li>
-                        </ul>
-                    </div>
-
-                    <div class="architecture-panel">
-                        <h4>Architecture Overview</h4>
-
-                        <div class="architecture-grid" aria-label="Project architecture flows">
-                            <div class="flow-group">
-                                <h5>Deployment Path</h5>
-                                <ol class="vertical-flow">
-                                    <li>GitHub</li>
-                                    <li>GitHub Actions</li>
-                                    <li>Amazon S3</li>
-                                    <li>Amazon CloudFront</li>
-                                    <li>Portfolio Website</li>
-                                </ol>
-                            </div>
-
-                            <div class="flow-group">
-                                <h5>Operations</h5>
-                                <div class="mini-flow" aria-label="CloudFront monitoring alert flow">
-                                    <span>CloudFront</span>
-                                    <span>CloudWatch</span>
-                                    <span>SNS Email Alerts</span>
-                                </div>
-
-                                <div class="mini-flow" aria-label="AWS budget monitoring flow">
-                                    <span>AWS Account</span>
-                                    <span>AWS Budget Monitoring</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
         </section>
 
         <section class="section other-projects-section" id="other-projects">
@@ -434,6 +526,25 @@
             </div>
         </section>
     </main>
+
+    <dialog class="image-dialog" id="workflow-dialog" aria-labelledby="workflow-dialog-title">
+        <div class="dialog-toolbar">
+            <div>
+                <p class="section-label">Workflow canvas</p>
+                <h2 id="workflow-dialog-title">AI Lead Capture and Follow-Up</h2>
+            </div>
+            <div class="dialog-actions">
+                <button type="button" id="image-zoom" aria-pressed="false">Zoom in</button>
+                <button type="button" id="image-close" autofocus>Close <span aria-hidden="true">×</span></button>
+            </div>
+        </div>
+        <div class="dialog-image-scroll" tabindex="0" role="region" aria-label="Workflow image; scroll to explore when zoomed in">
+            <img src="images/n8n1.png" alt="Google Sheets to text classification, an OpenRouter-powered AI agent, and Gmail follow-up in n8n." width="2273" height="1167" loading="lazy">
+        </div>
+        <p class="dialog-tip">Zoom in for details. Scroll to explore the canvas. Press Escape to close.</p>
+    </dialog>
+
+    <a class="back-to-top" href="#top" aria-label="Back to top" hidden>↑</a>
 
     <footer class="site-footer">
         <p>
